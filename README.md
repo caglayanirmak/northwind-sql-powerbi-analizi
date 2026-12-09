@@ -104,3 +104,5 @@ Dosya: `powerbi/northwind.pbix` (Power BI Desktop, Windows). Veri SQL Server'dak
 - Geç kargo yüzdesi iki paydayla verilir: tüm siparişler ve yalnızca kargolananlar.
 - Müşteri başına ortalama sipariş iki tabanla verilir: tüm müşteriler ve siparişi olanlar.
 - Müşteri sadakati analizinde hiç siparişi olmayan müşteriler `0 sipariş` grubunda gösterilir.
+- Bu projenin veri modelleme, SQL sorguları, Power BI (DAX/görselleştirme) ve dokümantasyon aşamalarında; kod optimizasyonu, hata ayıklama ve süreç hızlandırma amacıyla yapay zeka araçlarından destek alınmıştır.
+
