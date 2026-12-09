@@ -1,7 +1,6 @@
 ﻿/* =====================================================================
    01_kesif.sql
    Amaç: Veri setini tanımak, kapsamı ve eksik verileri görmek.
-   Gelir formülü (tüm dosyalarda aynı): UnitPrice * Quantity * (1 - Discount)
    ===================================================================== */
 
 USE Northwind;
